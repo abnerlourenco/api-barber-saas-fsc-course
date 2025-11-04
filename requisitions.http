@@ -1,0 +1,30 @@
+POST http://localhost:3333/users
+Content-Type: application/json
+
+{
+  "firstName": "Joao",
+  "lastName": "Doido",
+  "email": "joaodoido@email.com",
+  "password": "12345678"
+}
+
+###
+
+GET http://localhost:3333/users
+
+###
+
+GET http://localhost:3333/users/6909ccd2f7af6ea5ab00d732
+
+###
+
+PATCH http://localhost:3333/users/6909ccd2f7af6ea5ab00d732
+Content-Type: application/json
+
+{
+  "email": "josemariaalterado2@email.com"
+}
+
+###
+
+DELETE http://localhost:3333/users/6909da236abe69aee252a6d9
